@@ -1,0 +1,4 @@
+requests
+schedule
+packaging
+tqdm
