@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/940323892.svg)](https://doi.org/10.5281/zenodo.21942724)
+
 # Knowledge Graph Updater for Python Packages
 
 This project maintains an up-to-date knowledge graph of Python packages hosted on PyPI, stored as a compressed JSON file (`KGraph.zip`) in a private GitHub repository. The script automates the process of downloading the knowledge graph, updating it with the latest package versions and dependencies, and uploading it back to the repository. It supports daily updates for 20 popular packages and weekly updates for all packages in the graph.
