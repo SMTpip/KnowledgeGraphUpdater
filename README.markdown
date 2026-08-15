@@ -1,4 +1,5 @@
-[![DOI](https://zenodo.org/badge/940323892.svg)](https://doi.org/10.5281/zenodo.21942724)
+[![DOI](https://zenodo.org/badge/1046500518.svg)](https://doi.org/10.5281/zenodo.21944394)
+
 
 # Knowledge Graph Updater for Python Packages
 
